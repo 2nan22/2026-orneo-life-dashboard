@@ -10,7 +10,7 @@ import {
 
 const DJANGO_URL = process.env.DJANGO_INTERNAL_URL ?? "http://backend:8000";
 const APP_URL = process.env.APP_URL ?? "http://localhost:3000";
-const REDIRECT_URI = `${APP_URL}/auth/callback/google`;
+const REDIRECT_URI = `${APP_URL}/api/auth/callback/google`;
 
 export async function POST(req: NextRequest) {
   const body = await req.json().catch(() => null);
